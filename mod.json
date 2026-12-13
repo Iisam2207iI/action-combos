@@ -1,0 +1,68 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "yourname.action-combos",
+	"name": "Action Combos",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Keybinds that toggle pause, show hitboxes and hide pause menu, alone or combined.",
+	"dependencies": [
+		{
+			"id": "geode.custom-keybinds",
+			"version": ">=1.4.0",
+			"importance": "required"
+		}
+	],
+	"settings": {
+		"combo1-pause": {
+			"type": "bool",
+			"name": "Combo 1: Toggle pause",
+			"default": true
+		},
+		"combo1-hitboxes": {
+			"type": "bool",
+			"name": "Combo 1: Toggle hitboxes",
+			"default": true
+		},
+		"combo1-hide-menu": {
+			"type": "bool",
+			"name": "Combo 1: Toggle hide pause menu",
+			"default": true
+		},
+		"combo2-pause": {
+			"type": "bool",
+			"name": "Combo 2: Toggle pause",
+			"default": true
+		},
+		"combo2-hitboxes": {
+			"type": "bool",
+			"name": "Combo 2: Toggle hitboxes",
+			"default": true
+		},
+		"combo2-hide-menu": {
+			"type": "bool",
+			"name": "Combo 2: Toggle hide pause menu",
+			"default": false
+		},
+		"combo3-pause": {
+			"type": "bool",
+			"name": "Combo 3: Toggle pause",
+			"default": false
+		},
+		"combo3-hitboxes": {
+			"type": "bool",
+			"name": "Combo 3: Toggle hitboxes",
+			"default": true
+		},
+		"combo3-hide-menu": {
+			"type": "bool",
+			"name": "Combo 3: Toggle hide pause menu",
+			"default": true
+		}
+	}
+}
